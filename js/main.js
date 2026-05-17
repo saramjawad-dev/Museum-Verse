@@ -1,5 +1,5 @@
 /**
- * main.js — shared logic for all LegacySphere sub-pages
+ * main.js — shared logic for all Museum-Verse sub-pages
  * Works with navbar/footer injected by shared-nav-footer.js
  */
 

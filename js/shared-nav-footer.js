@@ -1,6 +1,6 @@
 /**
  * shared-nav-footer.js
- * Injects the consistent LegacySphere navbar and footer into every sub-page.
+ * Injects the consistent Museum-Verse navbar and footer into every sub-page.
  * Include this script BEFORE closing </body> on all sub-pages.
  */
 
@@ -10,18 +10,18 @@
   const navHTML = `
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a class="brand" href="index.html" aria-label="LegacySphere Home">
+      <a class="brand" href="index.html" aria-label="Museum-Verse Home">
         <div class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 120 120" fill="none">
             <circle cx="60" cy="60" r="54" stroke="var(--gold)" stroke-width="1.5" opacity="0.7"/>
             <circle cx="60" cy="60" r="46" stroke="var(--gold-light)" stroke-width="1" opacity="0.4"/>
             <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
               font-family="Cinzel, serif" font-size="38" font-weight="700"
-              fill="var(--gold)" letter-spacing="2">LS</text>
+              fill="var(--gold)" letter-spacing="2">MV</text>
           </svg>
         </div>
         <div class="brand-text">
-          <div class="name">LegacySphere</div>
+          <div class="name">Museum-Verse</div>
           <div class="tag">Digital History Museum</div>
         </div>
       </a>
@@ -55,9 +55,9 @@
           <circle cx="60" cy="60" r="54" stroke="var(--gold)" stroke-width="1.5" opacity="0.7"/>
           <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
             font-family="Cinzel, serif" font-size="38" font-weight="700"
-            fill="var(--gold)" letter-spacing="2">LS</text>
+            fill="var(--gold)" letter-spacing="2">MV</text>
         </svg>
-        <span>LegacySphere</span>
+        <span>Museum-Verse</span>
       </div>
       <button id="closeDrawer" aria-label="Close menu">
         <i class="fa-solid fa-xmark"></i>
@@ -93,10 +93,10 @@
         <circle cx="60" cy="60" r="46" stroke="var(--gold-light)" stroke-width="1" opacity="0.3"/>
         <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
           font-family="Cinzel, serif" font-size="38" font-weight="700"
-          fill="var(--gold)" letter-spacing="2">LS</text>
+          fill="var(--gold)" letter-spacing="2">MV</text>
       </svg>
       <div>
-        <span class="footer-brand-name">LegacySphere</span>
+        <span class="footer-brand-name">Museum-Verse</span>
         <span class="footer-brand-tag">Digital History Museum · Est. 2024</span>
       </div>
     </div>
@@ -128,7 +128,7 @@
           </li>
           <li>
             <i class="fa-solid fa-envelope"></i>
-            <a href="mailto:info@legacysphere.com">info@legacysphere.com</a>
+            <a href="mailto:info@museum-verse.com">info@museum-verse.com</a>
           </li>
           <li>
             <i class="fa-solid fa-clock"></i>
@@ -170,7 +170,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p>© 2026 LegacySphere · Digital History Museum. All rights reserved.</p>
+      <p>© 2026 Museum-Verse · Digital History Museum. All rights reserved.</p>
       <div class="footer-bottom-links">
         <a href="#">Privacy Policy</a><span>·</span>
         <a href="#">Terms of Use</a><span>·</span>
