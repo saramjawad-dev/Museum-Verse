@@ -1,0 +1,61 @@
+/* responsive.css — sub-page responsive overrides */
+
+/* Banner heights */
+@media (max-width: 768px) {
+  .room-banner,
+  .art-banner,
+  .cultural-banner,
+  .science-banner { height: 340px !important; }
+
+  .banner-video { height: 340px !important; }
+  .banner-overlay { height: 340px !important; }
+}
+
+@media (max-width: 520px) {
+  .room-banner,
+  .art-banner,
+  .cultural-banner,
+  .science-banner { height: 280px !important; }
+
+  .banner-video { height: 280px !important; }
+  .banner-overlay { height: 280px !important; }
+
+  .banner-content h1 { font-size: 1.6rem !important; letter-spacing: 2px !important; }
+
+  .back { padding: 40px 16px !important; }
+}
+
+/* Index hero mobile */
+@media (max-width: 920px) {
+  .play svg { display: none; }
+
+  .hero-right {
+    top: auto !important;
+    bottom: 60px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    display: flex !important;
+  }
+
+  .play { width: auto !important; height: auto !important; }
+
+  .enter-btn {
+    position: static !important;
+    display: block !important;
+    padding: 14px 32px !important;
+    font-size: 12px !important;
+  }
+}
+
+/* Timeline mobile */
+@media (max-width: 520px) {
+  .evolution-timeline-container { padding: 60px 12px !important; }
+  .main-heading { font-size: 1.5rem !important; letter-spacing: 3px !important; }
+  .timeline-content { width: 90% !important; }
+  .glow-track { left: 10% !important; }
+  .timeline-row.left,
+  .timeline-row.right {
+    justify-content: flex-start !important;
+    transform: translateY(30px) !important;
+  }
+}

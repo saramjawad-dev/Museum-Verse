@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LegacySphere — Digital History Museum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+
+      <!-- Brand -->
+      <a class="brand" href="index.html" aria-label="LegacySphere Home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="54" stroke="var(--gold)" stroke-width="1.5" opacity="0.7"/>
+            <circle cx="60" cy="60" r="46" stroke="var(--gold-light)" stroke-width="1" opacity="0.4"/>
+            <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
+              font-family="Cinzel, serif" font-size="38" font-weight="700"
+              fill="var(--gold)" letter-spacing="2">LS</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="name">LegacySphere</div>
+          <div class="tag">Digital History Museum</div>
+        </div>
+      </a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-center" aria-label="Primary navigation">
+        <div class="menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="rooms.html" class="nav-link">Galleries</a>
+          <a href="timeline.html" class="nav-link">Timeline</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Right side: CTA + hamburger -->
+      <div class="nav-right">
+        <a href="rooms.html" class="nav-cta">
+          <i class="fa-solid fa-archway"></i>
+          Visit Museum
+        </a>
+        <button class="icon-btn" id="openDrawer" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ===== MOBILE DRAWER ===== -->
+  <div class="mobile-drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="drawer-brand">
+        <svg viewBox="0 0 120 120" fill="none" width="32" height="32">
+          <circle cx="60" cy="60" r="54" stroke="var(--gold)" stroke-width="1.5" opacity="0.7"/>
+          <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
+            font-family="Cinzel, serif" font-size="38" font-weight="700"
+            fill="var(--gold)" letter-spacing="2">LS</text>
+        </svg>
+        <span>LegacySphere</span>
+      </div>
+      <button id="closeDrawer" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-links">
+      <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="rooms.html"><i class="fa-solid fa-archway"></i> Galleries</a>
+      <a href="timeline.html"><i class="fa-solid fa-timeline"></i> Timeline</a>
+      <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+      <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+    </div>
+
+    <div class="drawer-footer">
+      <a href="rooms.html" class="drawer-cta">Enter Museum</a>
+    </div>
+  </div>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- ===== MAIN ===== -->
+  <main id="top">
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div class="hero-bg" style="background-image:url('assets/images/banner2.jpg')"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="ornament-line"></span>
+          <span>Est. 2024 · Digital Collection</span>
+          <span class="ornament-line"></span>
+        </div>
+        <h1>Legacy<br>Sphere</h1>
+        <p class="hero-sub">Where History Lives Beyond Time.</p>
+        <div class="hero-divider">
+          <svg viewBox="0 0 200 20" fill="none">
+            <line x1="0" y1="10" x2="80" y2="10" stroke="var(--gold)" stroke-width="0.8" opacity="0.6"/>
+            <circle cx="100" cy="10" r="4" stroke="var(--gold)" stroke-width="1" fill="none"/>
+            <circle cx="100" cy="10" r="1.5" fill="var(--gold)" opacity="0.8"/>
+            <line x1="120" y1="10" x2="200" y2="10" stroke="var(--gold)" stroke-width="0.8" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="play">
+          <svg width="240" height="240" viewBox="0 0 240 240">
+            <defs>
+              <path id="circlePath" d="M120,120 m-90,0 a90,90 0 1,1 180,0 a90,90 0 1,1 -180,0"/>
+            </defs>
+            <g class="ring">
+              <text font-family="Cinzel" font-size="13" fill="var(--gold-light)" letter-spacing="4" opacity="0.85">
+                <textPath href="#circlePath" startOffset="50%" text-anchor="middle">
+                  DISCOVER MORE • DISCOVER MORE • DISCOVER MORE •
+                </textPath>
+              </text>
+            </g>
+          </svg>
+          <button class="enter-btn" id="enterMuseum">ENTER MUSEUM</button>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ORNAMENT -->
+    <div class="section-ornament" aria-hidden="true">
+      <svg viewBox="0 0 600 40" fill="none">
+        <line x1="0" y1="20" x2="240" y2="20" stroke="var(--gold)" stroke-width="0.6" opacity="0.4"/>
+        <path d="M255 20 L265 12 L275 20 L265 28 Z" stroke="var(--gold)" stroke-width="0.8" fill="none" opacity="0.7"/>
+        <circle cx="300" cy="20" r="6" stroke="var(--gold)" stroke-width="1" fill="none" opacity="0.8"/>
+        <circle cx="300" cy="20" r="2" fill="var(--gold)" opacity="0.6"/>
+        <path d="M325 20 L335 12 L345 20 L335 28 Z" stroke="var(--gold)" stroke-width="0.8" fill="none" opacity="0.7"/>
+        <line x1="360" y1="20" x2="600" y2="20" stroke="var(--gold)" stroke-width="0.6" opacity="0.4"/>
+      </svg>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <div class="about-left">
+          <p class="section-label">Our Mission</p>
+          <h2>About<br>LegacySphere</h2>
+          <div class="gold-rule"></div>
+          <p>LegacySphere is a digital gateway to human history. Our museum experience blends ancient artifacts, immersive storytelling, and modern technology to bring the past into the present.</p>
+          <p>From forgotten civilizations to timeless masterpieces, LegacySphere allows visitors to explore culture, knowledge, and discovery inside a beautifully crafted digital universe.</p>
+        </div>
+        <div class="about-right">
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-landmark"></i></div>
+            <h3>Ancient Artifacts</h3>
+            <p>Discover rare objects and relics preserved through centuries of history.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-vr-cardboard"></i></div>
+            <h3>Digital Experience</h3>
+            <p>An immersive museum environment designed for modern exploration.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+            <h3>Global Culture</h3>
+            <p>Explore civilizations and traditions from across the world.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights-section">
+      <div class="highlights-inner">
+        <p class="section-label">Permanent Collection</p>
+        <h2 class="highlights-title">Featured Galleries</h2>
+        <div class="gold-rule centered"></div>
+        <div class="highlights-grid">
+          <a href="ancient.html" class="highlight-card">
+            <div class="highlight-img" style="background-image:url('assets/images/ancient.jpeg')"></div>
+            <div class="highlight-overlay"></div>
+            <div class="highlight-info"><span class="highlight-cat">Antiquity</span><h3>Ancient World</h3></div>
+          </a>
+          <a href="art.html" class="highlight-card highlight-card--tall">
+            <div class="highlight-img" style="background-image:url('assets/images/art.jpg')"></div>
+            <div class="highlight-overlay"></div>
+            <div class="highlight-info"><span class="highlight-cat">Fine Arts</span><h3>Paintings &amp; Sculpture</h3></div>
+          </a>
+          <a href="science.html" class="highlight-card">
+            <div class="highlight-img" style="background-image:url('assets/images/spacestation.png')"></div>
+            <div class="highlight-overlay"></div>
+            <div class="highlight-info"><span class="highlight-cat">Science</span><h3>Innovation &amp; Discovery</h3></div>
+          </a>
+          <a href="cultural.html" class="highlight-card">
+            <div class="highlight-img" style="background-image:url('assets/images/festival.jpg')"></div>
+            <div class="highlight-overlay"></div>
+            <div class="highlight-info"><span class="highlight-cat">Culture</span><h3>World Traditions</h3></div>
+          </a>
+        </div>
+        <div class="highlights-cta">
+          <a href="rooms.html" class="museum-btn">View All Galleries</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORNAMENT -->
+    <div class="section-ornament" aria-hidden="true">
+      <svg viewBox="0 0 600 40" fill="none">
+        <line x1="0" y1="20" x2="240" y2="20" stroke="var(--gold)" stroke-width="0.6" opacity="0.4"/>
+        <path d="M255 20 L265 12 L275 20 L265 28 Z" stroke="var(--gold)" stroke-width="0.8" fill="none" opacity="0.7"/>
+        <circle cx="300" cy="20" r="6" stroke="var(--gold)" stroke-width="1" fill="none" opacity="0.8"/>
+        <circle cx="300" cy="20" r="2" fill="var(--gold)" opacity="0.6"/>
+        <path d="M325 20 L335 12 L345 20 L335 28 Z" stroke="var(--gold)" stroke-width="0.8" fill="none" opacity="0.7"/>
+        <line x1="360" y1="20" x2="600" y2="20" stroke="var(--gold)" stroke-width="0.6" opacity="0.4"/>
+      </svg>
+    </div>
+
+    <!-- TIMELINE -->
+    <section class="evolution-timeline-container">
+      <p class="section-label" style="text-align:center">Through the Ages</p>
+      <h2 class="main-heading">Evolution of History</h2>
+      <div class="gold-rule centered"></div>
+      <div class="history-timeline">
+        <div class="glow-track"><div class="glow-progress"></div></div>
+        <div class="timeline-row left" data-room="blueprint"><div class="timeline-content"><span class="year">1800</span><div class="milestone-block"><h3>The Industrial Dawn</h3><p>Steam power begins to reshape the global landscape.</p></div></div></div>
+        <div class="timeline-row right" data-room="evolution"><div class="timeline-content"><span class="year">1850</span><div class="milestone-block"><h3>Age of Expansion</h3><p>Railroads connect distant frontiers, accelerating trade.</p></div></div></div>
+        <div class="timeline-row left" data-room="science"><div class="timeline-content"><span class="year">1900</span><div class="milestone-block science-parallax"><h3>The Modern Turn</h3><p>Electricity and flight redefine human capability.</p></div></div></div>
+        <div class="timeline-row right" data-room="digital"><div class="timeline-content"><span class="year">1950</span><div class="milestone-block"><h3>The Atomic Age</h3><p>A new era of physics and digital computing begins.</p></div></div></div>
+        <div class="timeline-row left" data-room="information"><div class="timeline-content"><span class="year">2000</span><div class="milestone-block"><h3>Information Era</h3><p>The global network connects every corner of the Earth.</p></div></div></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="contact-inner">
+        <p class="section-label" style="text-align:center">Get In Touch</p>
+        <h2 class="contact-title">Contact Us</h2>
+        <div class="gold-rule centered"></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Address</strong>
+                <span>Cromwell Road, New Town SW7<br>London, England</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <span><a href="tel:+442079422000">+44 (0)20 7942 2000</a></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:info@legacysphere.com">info@legacysphere.com</a></span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Mon – Fri: 9:00 AM – 6:00 PM<br>Sat – Sun: 10:00 AM – 5:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" placeholder="How can we help?">
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+            <p class="form-success" id="formSuccess">✓ Message sent! We'll get back to you soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="museum-footer" id="footer">
+
+    <div class="footer-top-ornament" aria-hidden="true">
+      <svg viewBox="0 0 600 30" fill="none">
+        <line x1="0" y1="15" x2="260" y2="15" stroke="var(--gold)" stroke-width="0.6" opacity="0.3"/>
+        <circle cx="300" cy="15" r="5" stroke="var(--gold)" stroke-width="1" fill="none" opacity="0.6"/>
+        <line x1="340" y1="15" x2="600" y2="15" stroke="var(--gold)" stroke-width="0.6" opacity="0.3"/>
+      </svg>
+    </div>
+
+    <!-- Brand row -->
+    <div class="footer-brand-row">
+      <svg viewBox="0 0 120 120" fill="none" width="56" height="56">
+        <circle cx="60" cy="60" r="54" stroke="var(--gold)" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="60" cy="60" r="46" stroke="var(--gold-light)" stroke-width="1" opacity="0.3"/>
+        <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle"
+          font-family="Cinzel, serif" font-size="38" font-weight="700"
+          fill="var(--gold)" letter-spacing="2">LS</text>
+      </svg>
+      <div>
+        <p class="footer-brand-name">LegacySphere</p>
+        <p class="footer-brand-tag">Digital History Museum · Est. 2024</p>
+      </div>
+    </div>
+
+    <div class="footer-container">
+
+      <!-- Col 1: Navigation -->
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-house fa-xs"></i> Home</a></li>
+          <li><a href="rooms.html"><i class="fa-solid fa-archway fa-xs"></i> All Galleries</a></li>
+          <li><a href="ancient.html"><i class="fa-solid fa-scroll fa-xs"></i> Ancient Room</a></li>
+          <li><a href="art.html"><i class="fa-solid fa-palette fa-xs"></i> Modern Art</a></li>
+          <li><a href="cultural.html"><i class="fa-solid fa-globe fa-xs"></i> Cultural Heritage</a></li>
+          <li><a href="science.html"><i class="fa-solid fa-flask fa-xs"></i> Science &amp; Innovation</a></li>
+          <li><a href="timeline.html"><i class="fa-solid fa-timeline fa-xs"></i> Timeline</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 2: Contact -->
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Cromwell Road, New Town SW7<br>London, England</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+442079422000">+44 (0)20 7942 2000</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@legacysphere.com">info@legacysphere.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <span>Mon–Fri 9AM–6PM<br>Sat–Sun 10AM–5PM</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Creator + Social -->
+      <div class="footer-col">
+        <h3>Creator</h3>
+        <div class="footer-creator">
+          <div class="creator-avatar"><i class="fa-solid fa-user-pen"></i></div>
+          <div>
+            <p class="creator-name">Saram Jawad</p>
+            <a href="mailto:saramjawad@gmail.com" class="creator-email">
+              <i class="fa-solid fa-envelope fa-xs"></i>
+              saramjawad@gmail.com
+            </a>
+          </div>
+        </div>
+        <h3 style="margin-top:28px">Follow Us</h3>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="Twitter / X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 4: Newsletter -->
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p class="footer-newsletter-text">Subscribe to receive updates on new exhibitions, events, and historical discoveries.</p>
+        <form class="footer-newsletter" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+          <button type="submit">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+        <p class="newsletter-success" id="newsletterSuccess">✓ Subscribed successfully!</p>
+        <p class="footer-newsletter-note">No spam. Unsubscribe anytime.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 LegacySphere · Digital History Museum. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <span>·</span>
+        <a href="#">Terms of Use</a>
+        <span>·</span>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <div class="page-transition" id="pageTransition"></div>
+  <script src="js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+/* room.css — imports shared system, adds page-specific styles */
+@import url('museum.css');
+
+.ancient-room {
+  min-height: 100vh;
+  background: var(--dark);
+  padding-bottom: 60px;
+}
+
+.room-banner {
+  background-image: url('../assets/images/roombg.jpeg');
+  background-size: cover;
+  background-position: center;
+}

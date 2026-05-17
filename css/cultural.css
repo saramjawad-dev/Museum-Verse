@@ -1,0 +1,8 @@
+/* cultural.css — imports shared system, adds page-specific styles */
+@import url('museum.css');
+
+.cultural-room {
+  min-height: 100vh;
+  background: var(--dark);
+  padding-bottom: 60px;
+}
